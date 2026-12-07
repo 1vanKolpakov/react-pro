@@ -1,0 +1,29 @@
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border: 1px solid;
+  border-radius: 10px;
+  padding: 12px 16px;
+  margin-bottom: 8px;
+}
+
+.card p {
+  margin: 0 0 4px;
+}
+
+.card button {
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.completed {
+  border-color: #86b88a;
+  background-color: #e5f4e7;
+}
+
+.incomplete {
+  border-color: #d6b56c;
+  background-color: #f8edcf;
+}
