@@ -1,7 +1,7 @@
+import { TaskPage } from 'pages/tasks'
+
 function App() {
-  return (<>
-  <p>init</p>
-  </>)
+  return <TaskPage />
 }
 
 export default App
